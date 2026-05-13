@@ -1,0 +1,5 @@
+name: demo
+version: 1.0.0
+main: cn.dawnstring.simweb.demo.DemoPlugin
+port: 8081
+description: "Demo plugin - serves a REST API and static frontend"

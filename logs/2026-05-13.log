@@ -1,0 +1,22 @@
+[2026-05-13 15:38:13] [INFO] ========================================
+[2026-05-13 15:38:13] [INFO]   SimWeb v1.0.0 (Build 20260513)
+[2026-05-13 15:38:13] [INFO] ========================================
+[2026-05-13 15:38:13] [INFO] Initializing core config...
+[2026-05-13 15:38:13] [INFO] Loading plugins...
+[2026-05-13 15:38:13] [WARN] Skipping demo: no JAR files found in demo
+[2026-05-13 15:38:13] [INFO] No plugins loaded
+[2026-05-13 15:38:13] [INFO] SimWeb started in 65ms
+[2026-05-13 15:38:13] [INFO] 0 plugin(s) active
+[2026-05-13 15:38:13] [INFO] Shutting down SimWeb...
+[2026-05-13 15:38:13] [INFO] SimWeb shutdown complete
+[2026-05-13 15:42:41] [INFO] ========================================
+[2026-05-13 15:42:41] [INFO]   SimWeb v1.0.0 (Build 20260513)
+[2026-05-13 15:42:41] [INFO] ========================================
+[2026-05-13 15:42:41] [INFO] Initializing core config...
+[2026-05-13 15:42:41] [INFO] Loading plugins...
+[2026-05-13 15:42:41] [WARN] Skipping demo: no JAR files found in demo
+[2026-05-13 15:42:41] [INFO] No plugins loaded
+[2026-05-13 15:42:41] [INFO] SimWeb started in 100ms
+[2026-05-13 15:42:41] [INFO] 0 plugin(s) active
+[2026-05-13 15:43:09] [INFO] Shutting down SimWeb...
+[2026-05-13 15:43:09] [INFO] SimWeb shutdown complete
